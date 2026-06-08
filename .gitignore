@@ -1,0 +1,31 @@
+# Built artifacts
+/build/
+/app/build/
+/captures/
+.gradle/
+local.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ──────────────────────────────────────────────────────────────────────────
+# Audio bundle — 572 MB pack of all 71 345 MP3 pronunciations.
+# Too big for GitHub (100 MB hard file limit). Regenerate locally with:
+#
+#     # PowerShell, from this directory
+#     Add-Type -AssemblyName System.IO.Compression.FileSystem
+#     [System.IO.Compression.ZipFile]::CreateFromDirectory(
+#         "<path-to>\cobuild\extraction\mp3",
+#         "app\src\main\assets\audio.zip",
+#         [System.IO.Compression.CompressionLevel]::NoCompression, $false)
+#
+# The five dictionary ZIPs (cobuild_*.zip, ~18 MB total) ARE committed so the
+# app builds out of the box minus pronunciation playback.
+# ──────────────────────────────────────────────────────────────────────────
+app/src/main/assets/audio.zip
